@@ -1,1 +1,3 @@
-Ceci est mon premier fichier texte de Git modifié 5x.
+Ceci est mon 1er fichier texte de Git
+Modifié et avec stash 
+Avec branche modifié à 17h00
