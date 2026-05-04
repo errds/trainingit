@@ -1,1 +1,3 @@
-Ceci est mon 1er fichier texte de Git modifié et avec stash avec branche
+Ceci est mon 1er fichier texte de Git
+Modifié et avec stash 
+Avec branche ajouté
