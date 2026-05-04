@@ -1,2 +1,1 @@
-Bonjour,
-Ceci est mon premier fichier texte Git.
+Ceci est mon premier fichier texte de Git modifié 2x.
