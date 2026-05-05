@@ -1,4 +1,4 @@
-Version A 05/05/2026 à 09h20
+Version A 05/05/2026 à 09h22
 Résoudre les conflits
 Modifié et avec stash 
 Avec branche modifié today
