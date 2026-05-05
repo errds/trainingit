@@ -1,3 +1,2 @@
-Ceci est mon 1er fichier texte de Git
-Modifié et avec stash 
-Avec branche modifié à 17h00
+Version A+
+Résoudre les conflits
