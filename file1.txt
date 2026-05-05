@@ -1,5 +1,6 @@
-Version A 05/05/2026 à 09h22
+Version A 05/05/2026 à 10h18 (rebase)
 Résoudre les conflits
 Modifié et avec stash 
 Avec branche modifié today
+
 
